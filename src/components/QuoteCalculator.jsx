@@ -184,9 +184,7 @@ const QuoteCalculator = () => {
       {/* Christmas header */}
       <div className="text-center mb-10 relative overflow-hidden rounded-xl">
         <div className="absolute top-0 left-0 right-0 bottom-0 bg-linear-to-r from-red-500/20 to-green-500/20 -z-10"></div>
-        <div className="absolute top-20px right-5 text-4xl transform rotate-15 drop-shadow-lg z-10">
-          🎅
-        </div>
+
         <h1 className="text-4xl font-bold text-white mb-4 pt-4">
           Instant Quote Calculator
         </h1>

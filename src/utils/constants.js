@@ -20,7 +20,7 @@ export const PLACEMENT_FORM_URLS = {
   '4-5 years': 'https://adobe.ly/47ROYon'
 };
 
-export const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxpCxbucLg9QltqxK_5QnnuCG_taDSqkq1lVIuMH3Yxg2bRq11aIgLFUUtlNF3E1atx/exec';
+export const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxouAXJH6_r_9o26dQgzGkgQIyt_JwMq7tcFep3AoX1sQn4HaPHF7SQcqRCiQsMo1_LhA/exec';
 
 export const EMAILJS_CONFIG = {
   PUBLIC_KEY: '4qTLXEf5F69EUfjcm',
